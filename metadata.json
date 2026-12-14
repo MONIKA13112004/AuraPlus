@@ -1,0 +1,6 @@
+{
+  "name": "AuraPulse AI — Customer Intelligence & Routine Studio",
+  "description": "AI-powered customer intelligence, multilingual review analysis, personalized AM/PM skincare & haircare routine advisor, smart support triage, and prompt engineering lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
